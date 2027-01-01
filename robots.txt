@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xushan0425.github.io/yubai-blog/sitemap.xml

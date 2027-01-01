@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="p3Title p3Desc">
+  <title id="p3Title">给个人网站做减法</title>
+  <desc id="p3Desc">网格纸背景上叠放着浏览器窗口、代码编辑器、便签和一枚橙色圆形。</desc>
+  <defs>
+    <pattern id="p3Grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#1e2d2e" stroke-opacity=".12" stroke-width="1.5"/>
+    </pattern>
+    <filter id="p3Grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#e7dbc9"/>
+  <rect width="1200" height="900" fill="url(#p3Grid)"/>
+  <circle cx="972" cy="352" r="236" fill="#db5a37"/>
+  <circle cx="972" cy="352" r="270" fill="none" stroke="#1e2d2e" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 12"/>
+  <path d="M1032 690l68 68M1100 690l-68 68" stroke="#1e2d2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M80 744v56M52 772h56" stroke="#1e2d2e" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- browser mockup -->
+  <g transform="rotate(-2 450 420)">
+    <rect x="126" y="201" width="680" height="470" rx="6" fill="#1d2c2d" opacity=".16"/>
+    <rect x="110" y="185" width="680" height="470" rx="6" fill="#faf3e6" stroke="#1e2d2e" stroke-width="4"/>
+    <path d="M114 233h672v-44c0-2-2-4-4-4H114Z" fill="#1e2d2e"/>
+    <circle cx="144" cy="210" r="7" fill="#e26948"/>
+    <circle cx="168" cy="210" r="7" fill="#e2b768"/>
+    <circle cx="192" cy="210" r="7" fill="#80967c"/>
+    <rect x="240" y="200" width="272" height="22" rx="11" fill="#f7efdf" opacity=".16"/>
+    <rect x="260" y="207" width="142" height="8" rx="4" fill="#f7efdf" opacity=".55"/>
+    <path d="M114 238v413h150V238Z" fill="#d4ddd3"/>
+    <circle cx="146" cy="278" r="14" fill="#1e2d2e"/>
+    <path d="M166 272h66M166 286h44" stroke="#1e2d2e" stroke-width="7" stroke-linecap="round" opacity=".65"/>
+    <g stroke="#1e2d2e" stroke-width="7" stroke-linecap="round" opacity=".42">
+      <path d="M140 334h94M140 360h72M140 386h86M140 412h60"/>
+    </g>
+    <rect x="136" y="458" width="102" height="30" rx="15" fill="#dc5a36"/>
+
+    <rect x="292" y="272" width="184" height="16" rx="4" fill="#1e2d2e" opacity=".25"/>
+    <path d="M292 314h270M292 346h196" stroke="#1e2d2e" stroke-width="17" stroke-linecap="round"/>
+    <path d="M292 382h226M292 404h162" stroke="#9c9486" stroke-width="8" stroke-linecap="round"/>
+    <rect x="292" y="438" width="270" height="128" rx="4" fill="#e8cfa4" stroke="#1e2d2e" stroke-width="3"/>
+    <circle cx="468" cy="486" r="38" fill="#dc5a36"/>
+    <path d="M292 546c62-54 112-40 158-16 42 22 76 8 112-22v58H292Z" fill="#6c806a"/>
+    <rect x="598" y="272" width="154" height="128" rx="4" fill="#29423f"/>
+    <circle cx="675" cy="328" r="30" fill="#f3d28a"/>
+    <path d="M622 374c26-24 56-26 86-8 14 8 28 10 44 4v30h-130Z" fill="#dc5a36"/>
+    <rect x="598" y="420" width="154" height="14" rx="4" fill="#1e2d2e" opacity=".7"/>
+    <rect x="598" y="446" width="104" height="10" rx="4" fill="#9c9486"/>
+    <rect x="292" y="588" width="142" height="42" rx="2" fill="#dc5a36"/>
+    <path d="M318 610h74M382 602l12 8-12 8" fill="none" stroke="#fff7ea" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M462 610h98" stroke="#9c9486" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- sticky note -->
+  <g transform="rotate(7 1012 176)">
+    <rect x="930" y="102" width="162" height="148" fill="#14211f" opacity=".18"/>
+    <rect x="924" y="94" width="162" height="148" fill="#f2cf7e"/>
+    <circle cx="1005" cy="116" r="8" fill="#dc5a36"/>
+    <path d="M952 150h98M952 172h78M952 194h90" stroke="#1e2d2e" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+    <path d="M952 220c30-12 56-12 82 0" fill="none" stroke="#dc5a36" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- code editor -->
+  <g transform="rotate(2 850 612)">
+    <rect x="580" y="490" width="534" height="304" rx="6" fill="#101d1d" opacity=".3"/>
+    <rect x="566" y="474" width="534" height="304" rx="6" fill="#1d2d2e"/>
+    <path d="M566 514h534v-34c0-3-3-6-6-6H572c-3 0-6 3-6 6Z" fill="#162424"/>
+    <circle cx="592" cy="494" r="6" fill="#e26948"/>
+    <circle cx="612" cy="494" r="6" fill="#e2b768"/>
+    <circle cx="632" cy="494" r="6" fill="#80967c"/>
+    <path d="M790 488h148" stroke="#f2e9d8" stroke-width="6" stroke-linecap="round" opacity=".3"/>
+    <g stroke-linecap="round" stroke-width="9">
+      <path d="M598 552h34" stroke="#dd6a49"/>
+      <path d="M646 552h68" stroke="#e7c071"/>
+      <path d="M728 552h110" stroke="#8fa88a"/>
+      <path d="M618 582h74" stroke="#8fa88a"/>
+      <path d="M706 582h146" stroke="#f1e8d6"/>
+      <path d="M618 612h46" stroke="#dd6a49"/>
+      <path d="M678 612h174" stroke="#e7c071"/>
+      <path d="M618 642h104" stroke="#f1e8d6"/>
+      <path d="M736 642h88" stroke="#8fa88a"/>
+      <path d="M618 672h62" stroke="#8fa88a"/>
+      <path d="M694 672h146" stroke="#e7c071"/>
+      <path d="M598 702h18" stroke="#dd6a49"/>
+      <path d="M630 702h64" stroke="#dd6a49"/>
+      <path d="M708 702h122" stroke="#f1e8d6"/>
+      <path d="M618 732h118" stroke="#8fa88a"/>
+      <path d="M750 732h46" stroke="#dd6a49"/>
+    </g>
+    <path d="M950 664v54l16-14 12 28 13-6-12-27 22-1Z" fill="#fbf3e4" stroke="#162424" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <g fill="none" stroke="#1e2d2e" stroke-width="5" stroke-linecap="round" opacity=".7">
+    <path d="M82 148h44M104 126v44"/>
+    <path d="M1100 826h40M1120 806v40"/>
+  </g>
+  <circle cx="130" cy="830" r="12" fill="#db5a37"/>
+  <circle cx="516" cy="800" r="24" fill="none" stroke="#1e2d2e" stroke-width="4" stroke-dasharray="4 9"/>
+
+  <rect width="1200" height="900" filter="url(#p3Grain)" opacity=".5" style="mix-blend-mode:multiply"/>
+</svg>

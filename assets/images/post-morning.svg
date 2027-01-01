@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="p2Title p2Desc">
+  <title id="p2Title">慢一点的早晨</title>
+  <desc id="p2Desc">圆窗前放着一杯冒着热气的咖啡，阳光把杯沿染成暖色。</desc>
+  <defs>
+    <clipPath id="p2Round">
+      <circle cx="824" cy="366" r="234"/>
+    </clipPath>
+    <linearGradient id="p2Sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b4c9ca"/>
+      <stop offset=".62" stop-color="#ecd0a8"/>
+      <stop offset="1" stop-color="#eab077"/>
+    </linearGradient>
+    <filter id="p2Grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#e8d8c1"/>
+  <path d="M0 0h88v652H0zM1112 0h88v652h-88z" fill="#dfceb6"/>
+  <path d="M0 650h1200" stroke="#1e2d2e" stroke-opacity=".22" stroke-width="2"/>
+
+  <!-- round window -->
+  <circle cx="824" cy="366" r="268" fill="#1d2c2d"/>
+  <g clip-path="url(#p2Round)">
+    <rect x="586" y="128" width="476" height="476" fill="url(#p2Sky)"/>
+    <circle cx="856" cy="410" r="154" fill="#dc5a36"/>
+    <circle cx="856" cy="410" r="184" fill="none" stroke="#f7d6a4" stroke-opacity=".45" stroke-width="3"/>
+    <g fill="#f8f0e2" opacity=".8">
+      <rect x="638" y="282" width="118" height="18" rx="9"/>
+      <rect x="682" y="256" width="92" height="18" rx="9"/>
+      <rect x="890" y="242" width="92" height="15" rx="7.5" opacity=".62"/>
+    </g>
+    <path d="M586 522c72-46 156-52 232-24 64 24 122 22 176-8 32-18 58-20 84-10v130H586Z" fill="#73846e"/>
+    <path d="M586 558c86-34 174-30 248-4 58 20 114 14 168-10 22-10 44-12 66-6v72H586Z" fill="#566b5c"/>
+    <rect x="816" y="128" width="16" height="480" fill="#1d2c2d"/>
+    <rect x="586" y="348" width="480" height="14" fill="#1d2c2d"/>
+  </g>
+  <circle cx="824" cy="366" r="251" fill="none" stroke="#35504e" stroke-width="3"/>
+
+  <!-- table -->
+  <rect x="0" y="650" width="1200" height="250" fill="#29413f"/>
+  <rect x="0" y="650" width="1200" height="7" fill="#4d6863"/>
+  <path d="M0 752h1200M0 808h1200" stroke="#1d302f" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M180 650l-46 250M990 650l52 250" stroke="#1e3230" stroke-opacity=".45" stroke-width="2"/>
+
+  <!-- checked cloth -->
+  <path d="M0 650h258l-34 250H0Z" fill="#f1e3ce"/>
+  <g fill="#d55e3f" opacity=".62">
+    <path d="M0 690h240v16H0zM0 738h228v16H0zM0 786h218v16H0zM0 834h206v16H0z"/>
+    <path d="M42 650h16L40 900H24zM104 650h16l-12 250H92zM166 650h16l-18 250h-16zM222 650h16l-20 250h-16z"/>
+  </g>
+
+  <!-- saucer + cup -->
+  <ellipse cx="468" cy="774" rx="238" ry="48" fill="#162322" opacity=".38"/>
+  <ellipse cx="468" cy="754" rx="224" ry="47" fill="#ead8be"/>
+  <ellipse cx="468" cy="744" rx="224" ry="46" fill="#f8ecd9"/>
+  <ellipse cx="468" cy="744" rx="152" ry="28" fill="#ead8c0"/>
+
+  <path d="M604 624c106-12 104 92 0 82" fill="none" stroke="#f6ead7" stroke-width="25" stroke-linecap="round"/>
+  <path d="M604 626c78-4 78 68 0 66" fill="none" stroke="#d7c0a4" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+
+  <path d="M338 600c6 84 42 134 130 138 88-4 124-54 130-138Z" fill="#f8eddb"/>
+  <path d="M338 600c6 84 42 134 130 138V600Z" fill="#ead7bc" opacity=".7"/>
+  <path d="M368 636c6 46 22 72 58 86" fill="none" stroke="#fff9ef" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  <ellipse cx="468" cy="600" rx="131" ry="30" fill="#fff8ec"/>
+  <ellipse cx="468" cy="603" rx="108" ry="22" fill="#4b2d21"/>
+  <path d="M388 602c40-18 112-20 162 2" fill="none" stroke="#8b5d40" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+
+  <!-- steam -->
+  <g fill="none" stroke="#fff8ec" stroke-linecap="round" opacity=".62">
+    <path d="M402 556c-34-48 28-76 4-124-16-32-2-66 12-92" stroke-width="9"/>
+    <path d="M474 548c-32-56 34-82 8-142-14-32 2-58 12-84" stroke-width="11"/>
+    <path d="M544 558c-28-42 24-66 6-108-12-28 0-54 8-74" stroke-width="8"/>
+  </g>
+
+  <!-- folded paper -->
+  <g transform="rotate(8 900 792)">
+    <rect x="760" y="752" width="320" height="104" rx="3" fill="#14211f" opacity=".35"/>
+    <rect x="752" y="740" width="320" height="104" rx="3" fill="#f5e8d2"/>
+    <path d="M912 740v104" stroke="#cbb397" stroke-width="3"/>
+    <path d="M780 764h104M780 782h112M780 800h88M932 764h112M932 782h92M932 800h112" stroke="#b79f84" stroke-width="4" stroke-linecap="round"/>
+    <path d="M780 820h68M932 820h72" stroke="#b79f84" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- coffee beans -->
+  <g fill="#4d2e21">
+    <ellipse cx="734" cy="818" rx="24" ry="14" transform="rotate(-22 734 818)"/>
+    <ellipse cx="786" cy="842" rx="22" ry="13" transform="rotate(18 786 842)"/>
+    <ellipse cx="704" cy="856" rx="20" ry="12" transform="rotate(30 704 856)"/>
+  </g>
+  <g fill="none" stroke="#9b6a4c" stroke-width="2.5" stroke-linecap="round">
+    <path d="M720 822c9-5 19-5 28 0M776 834c6 6 14 9 22 8M694 859c5 7 13 9 21 7"/>
+  </g>
+
+  <!-- foreground leaves -->
+  <g>
+    <path d="M30 0c82 20 154 68 196 142M0 90c88 6 158 48 208 116M112 0c18 66 52 120 102 162" fill="none" stroke="#263d37" stroke-width="8" stroke-linecap="round"/>
+    <path d="M56 10c70 4 132 36 176 94-78 2-138-30-176-94ZM0 98c68-2 128 24 170 78-72 8-132-20-170-78ZM190 110c16-46 48-78 94-94 4 50-26 84-94 94ZM100 190c46-20 90-14 126 16-44 28-90 22-126-16Z" fill="#617a64"/>
+  </g>
+
+  <rect width="1200" height="900" filter="url(#p2Grain)" opacity=".5" style="mix-blend-mode:multiply"/>
+</svg>

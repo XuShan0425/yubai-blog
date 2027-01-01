@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>这一页走丢了 · 余白</title>
+  <meta name="description" content="你访问的页面不存在。回到余白首页，继续读点别的。">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f3eee5">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("yubai-theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="utility-bar container">
+      <span class="utility-meta">Vol. 07 · 2027.01</span>
+      <span class="utility-center">A quiet corner on the internet</span>
+      <span class="utility-right">
+        <a class="utility-link" href="feed.xml">RSS Feed</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到深色模式">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.3A8.5 8.5 0 0 1 9.7 3.6a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+          <span data-theme-label>夜间</span>
+        </button>
+      </span>
+    </div>
+    <div class="masthead container">
+      <a class="brand" href="index.html" aria-label="余白 · 返回首页">
+        <span class="brand-mark">余白</span>
+        <span class="brand-sub">YUBAI<br>NOTES</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html#writing">文章</a>
+        <a href="index.html#notes">手记</a>
+        <a href="index.html#about">关于</a>
+        <a href="feed.xml">订阅<span class="nav-arrow">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="not-found container">
+    <div>
+      <p class="eyebrow">Error · Page not found</p>
+      <p class="not-found-code" aria-hidden="true">404</p>
+      <h1 class="not-found-title">这一页，走丢在风里了</h1>
+      <p class="not-found-text">你要找的文章也许还没有写完，或者已经搬到了别处。不如先回到首页，泡杯茶，慢慢读点别的。</p>
+      <a class="btn btn-primary" href="index.html">
+        回到首页
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <a class="footer-brand" href="index.html">余白 <span>© <span data-current-year>2027</span> 予安</span></a>
+    <p class="footer-note">用 HTML、CSS 和一点耐心手写而成。</p>
+    <div class="footer-links">
+      <a href="feed.xml">RSS</a>
+      <a href="index.html#archive">全部文章</a>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

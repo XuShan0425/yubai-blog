@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>给个人网站做减法：没有框架，也能好好写博客 · 余白</title>
+  <meta name="description" content="一次关于个人主页的断舍离：不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。">
+  <meta name="author" content="予安">
+  <meta name="theme-color" content="#f3eee5">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="余白 · YUBAI NOTES">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="给个人网站做减法：没有框架，也能好好写博客">
+  <meta property="og:description" content="不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。">
+  <meta property="og:url" content="https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html">
+  <meta property="og:image" content="https://xushan0425.github.io/yubai-blog/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="余白 · YUBAI NOTES — 在喧闹的世界里，留一点余白">
+  <meta property="article:published_time" content="2026-12-06">
+  <meta property="article:section" content="技术">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="给个人网站做减法：没有框架，也能好好写博客">
+  <meta name="twitter:description" content="不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。">
+  <meta name="twitter:image" content="https://xushan0425.github.io/yubai-blog/assets/images/og-cover.png">
+  <meta name="twitter:image:alt" content="余白 · YUBAI NOTES — 在喧闹的世界里，留一点余白">
+  <link rel="canonical" href="https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="余白 · RSS" href="../feed.xml">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("yubai-theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="preload" href="../assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/noto-serif-sc-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "给个人网站做减法：没有框架，也能好好写博客",
+    "description": "一次关于个人主页的断舍离：不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。",
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "url": "https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html",
+    "image": ["https://xushan0425.github.io/yubai-blog/assets/images/og-cover.png"],
+    "wordCount": 3075,
+    "timeRequired": "PT10M",
+    "inLanguage": "zh-CN",
+    "articleSection": "技术",
+    "author": { "@type": "Person", "name": "予安" },
+    "publisher": { "@type": "Person", "name": "予安" },
+    "mainEntityOfPage": "https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html"
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="utility-bar container">
+      <span class="utility-meta">Vol. 07 · 2027.01</span>
+      <span class="utility-center">A quiet corner on the internet</span>
+      <span class="utility-right">
+        <a class="utility-link" href="../feed.xml">RSS Feed</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到深色模式">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.3A8.5 8.5 0 0 1 9.7 3.6a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+          <span data-theme-label>夜间</span>
+        </button>
+      </span>
+    </div>
+    <div class="masthead masthead--article container">
+      <a class="brand brand--small" href="../index.html" aria-label="余白 · 返回首页">
+        <span class="brand-mark">余白</span>
+        <span class="brand-sub">YUBAI<br>NOTES</span>
+      </a>
+      <div class="article-header-tools">
+        <nav class="main-nav" aria-label="主导航">
+          <a href="../index.html#writing">文章</a>
+          <a href="../index.html#notes">手记</a>
+          <a href="../index.html#about">关于</a>
+        </nav>
+        <a class="back-link" href="../index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span>返回首页</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="article-hero container">
+        <p class="eyebrow">技术 — Craft · No. 022</p>
+        <h1 class="article-title">给个人网站做减法：没有框架，也能好好写博客</h1>
+        <p class="article-deck">一次关于个人主页的断舍离：不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。</p>
+        <div class="article-meta">
+          <div class="author-chip">
+            <img src="../assets/images/avatar.svg" width="34" height="34" alt="">
+            <span><strong>予安</strong> · 写作者</span>
+          </div>
+          <div class="article-meta-info">
+            <time datetime="2026-12-06">2026 年 12 月 06 日</time>
+            <span aria-hidden="true">/</span>
+            <span>10 分钟阅读</span>
+            <span aria-hidden="true">/</span>
+            <span>约 3,100 字</span>
+          </div>
+        </div>
+        <figure class="article-cover">
+          <img src="../assets/images/post-web.svg" width="1200" height="900" alt="一张示意草图：浏览器窗口里是排版简洁的文章页面，旁边贴着便签，桌角放着一杯茶和一盆绿植。">
+        </figure>
+      </header>
+
+      <div class="article-layout container">
+        <div class="article-body">
+          <div class="prose">
+            <p>“你这个网站用的什么框架？”网站上线后，这是我被问得最多的一个问题。每次回答“没有框架，就是手写的 HTML 和 CSS”，对方通常会愣一下，然后露出一种“现在还有这种人”的表情。</p>
+            <p>其实，我并不是反对框架。恰好相反，工作里我每天都在用它们，也享受组件化和工程化带来的便利。正因为如此，轮到自己做一个很小的个人站点时，我才想把依赖降到最低。个人博客的需求其实简单得可怜：写文章，列出来，让别人能读到，能订阅。仅此而已。</p>
+
+            <h2 id="stack">从一堆技术选型开始</h2>
+            <p>最初，我也认真列过一张选型清单：Next.js 还是 Astro？用 Markdown 还是无头 CMS？评论用 Giscus 还是自建数据库？要不要上 Tailwind？图片优化、搜索、访问统计、暗色模式、RSS、站点地图……每多考虑一项，就多出一个待办，也多出一个可能出问题的地方。</p>
+            <p>两个星期过去，文章一个字没写，配置文件改了十几版。我盯着屏幕上密密麻麻的依赖树，突然觉得有点好笑：我只是想写点东西，怎么先把自己变成了一个运维。</p>
+            <p>于是我停下来问自己：如果这个博客只能做一件事，那是什么？答案是：让我愿意一直写下去。想清楚这一点后，大部分需求都可以被删掉。最终留下的只有四条：纯静态页面；手机上能舒服地读；改一篇文章足够简单；托管免费或足够便宜。</p>
+            <p>最后的方案是：<strong>HTML、CSS，加少量原生 JavaScript，托管在 GitHub Pages</strong>。没有构建步骤，没有 <code>node_modules</code>，不需要每隔几周处理一次依赖升级。改完一个文本文件，提交，网站就更新了。字体文件也放进仓库里，不依赖第三方 CDN。</p>
+
+            <h2 id="html">先让内容有位置</h2>
+            <p>手写不等于随便写。没有组件库兜底，每一个标签都要自己负责。第一件事是语义化：文章用 <code>&lt;article&gt;</code>，页头用 <code>&lt;header&gt;</code>，导航用 <code>&lt;nav&gt;</code>，日期用 <code>&lt;time datetime="..."&gt;</code>，正文标题按层级从 <code>h1</code> 往下排。这样做不只是“规范”，而是让屏幕阅读器、搜索引擎，还有半年后的自己，都能读懂这份文档。</p>
+            <p>首页的每篇文章，在源码里就是一段结构清楚的 HTML：</p>
+            <pre><code>&lt;article class="post-row" data-category="技术"&gt;
+  &lt;a class="post-row-link" href="posts/web-simplicity.html"&gt;
+    &lt;time class="post-date" datetime="2026-12-06"&gt;2026.12.06&lt;/time&gt;
+    &lt;h3 class="post-row-title"&gt;给个人网站做减法&lt;/h3&gt;
+    &lt;p class="post-row-excerpt"&gt;只留下文字、留白，和一点点手写的温度。&lt;/p&gt;
+  &lt;/a&gt;
+&lt;/article&gt;</code></pre>
+            <p>需要按分类筛选或搜索时，JavaScript 只要读取每一行的 <code>data-category</code> 和文本内容，再切换一个 <code>hidden</code> 属性就够了。没有虚拟 DOM，不需要水合，也不会有首屏白屏。当然，这种手写方式在文章多起来之后，列表会越来越难维护；等那一天真的来了，再引入生成器也不迟。工具应该服务于当下的问题，而不是提前解决想象中的问题。</p>
+
+            <h2 id="css">设计不是装饰</h2>
+            <p>做减法人人都在说，难的是取舍。一个个人主页当然可以很酷：全屏 WebGL 背景、随鼠标滚动的视差、会呼吸的渐变。但我希望别人打开这个站点时，第一感觉不是“技术好厉害”，而是“想坐下来读一会儿”。所以设计只从三件事开始：纸张的颜色、文字的大小、留白的比例。</p>
+            <p>颜色取自旧书页：暖一点的白、接近墨绿的深色，再加一点陶土橘作为唯一的亮色。标题用粗细对比明显的衬线字体，正文选择耐读的宋体，英文用斜体衬线字做点缀。阴影只留给需要被“拿起来”的卡片，线条只用来分隔，不用来堆叠。留白不是剩下没人要的地方，它和文字一样，是被认真安排的。</p>
+            <p>样式表里，颜色、字体、间距尽量都交给 CSS 变量。暗色模式并不需要另写一套样式，只要覆盖一小段变量，其余部分就会自动跟随。下面这些名字是不是很朴素？</p>
+            <pre><code>:root {
+  --paper: #f3eee5;
+  --ink: #1e2a28;
+  --accent: #c75b39;
+  --font-display: "Noto Serif SC", "Songti SC", serif;
+}
+
+[data-theme="dark"] {
+  --paper: #141b1a;
+  --ink: #ece4d6;
+  --accent: #e38662;
+}</code></pre>
+            <p>还有一些看不见的细节：为键盘用户保留清晰的焦点样式；给所有图片写好替代文字；用 <code>prefers-reduced-motion</code> 尊重不喜欢动画的人；在窄屏上把三栏布局重新排成一列。这些工作不会出现在截图里，但它们决定了一个网站是不是真的欢迎每一个人。</p>
+
+            <h2 id="deploy">让发布变成一件小事</h2>
+            <p>托管选择了 GitHub Pages。把整个静态站点放在仓库根目录（如果使用自定义域名或项目页，请确认根路径与链接前缀一致），再添加一个 Actions 工作流。以后每次推送到 <code>main</code> 分支，GitHub 会自动上传静态文件并部署。核心步骤只有四步：检出代码、配置 Pages、上传站点产物、执行部署。需要的权限也很克制，只有读取仓库内容、写入 Pages 和签发部署令牌。</p>
+            <p>下面是这个站点的发布流程，配置好后基本不用再管：</p>
+            <pre><code>permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4</code></pre>
+            <p>几个实际踩过、或者差点踩到的小坑：</p>
+            <ul>
+              <li><strong>Pages 的来源：</strong>在仓库的 Settings → Pages 里把 Source 设为 GitHub Actions，而不是 Deploy from a branch，否则工作流可能不会按预期触发。</li>
+              <li><strong>域名要统一：</strong>自定义域名在 Pages 设置里填写并开启 Enforce HTTPS。不要在仓库里再手动放一个与工作流冲突的 CNAME 文件，以免被每次部署覆盖。</li>
+              <li><strong>大小写敏感：</strong>本地 Windows 不区分 <code>images</code> 和 <code>Images</code>，部署到 Linux 后却会直接 404。路径最好从一开始就全部用小写。</li>
+              <li><strong>绝对地址：</strong>RSS、站点地图、分享卡片里的链接需要是完整网址。上线前把模板里的示例域名换成自己的正式域名，站内资源则统一使用相对路径，本地预览和子路径部署都不容易出错。</li>
+              <li><strong>别提交隐私信息：</strong>仓库若是公开的，真实邮箱、住址、后台密钥都不要写进静态文件；评论和统计如果暂时不需要，就先不加。</li>
+            </ul>
+            <p>比起“推送即发布”本身，更重要的是：发布这件事不再需要心理建设。想改一个字，改；写错了，回滚到上一个提交；不用担心某天一次依赖升级把整个网站弄坏。阻力越小，写下来的东西就越多。</p>
+
+            <h2 id="less">减法之后，剩下什么</h2>
+            <p>做减法不是目的，而是把注意力挪回内容。没有框架之后，我并没有凭空多出大把空闲时间，却明显少了很多“要不要升级、要不要换主题、要不要加个插件”的念头。打开编辑器，改一段文字，提交，然后关掉电脑。写作重新变成了一件很轻的事。</p>
+            <p>这个网站大概永远不会出现在技术周刊上，也不会有人为它的架构写分析文章。但它加载的地方，是我自己的。等哪天真的有了稳定的读者，需要评论、搜索或者多语言，再从容地加就好。先用最少的工具开始，让网站和写作一起慢慢长出来。也许，这就是手写一个个人网站最朴素的乐趣。</p>
+            <p class="article-signoff">—— 予安，写于一个没有 <code>npm install</code> 的下午</p>
+          </div>
+
+          <footer class="article-end">
+            <a class="next-card" href="reading-slowly.html">
+              <span>
+                <span class="next-label">下一篇 / Next</span>
+                <span class="next-title">把一本书读薄，再把日子读厚</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <div class="article-end-links">
+              <a class="back-link" href="../index.html#archive">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+                <span>返回文章列表</span>
+              </a>
+              <a class="back-link" href="../index.html#about">
+                <span>关于作者</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </footer>
+        </div>
+
+        <aside class="article-aside">
+          <div class="aside-inner">
+            <div class="aside-card">
+              <p class="aside-title">目录 / Contents</p>
+              <nav class="toc" aria-label="文章目录">
+                <a href="#stack">从一堆技术选型开始</a>
+                <a href="#html">先让内容有位置</a>
+                <a href="#css">设计不是装饰</a>
+                <a href="#deploy">让发布变成一件小事</a>
+                <a href="#less">减法之后，剩下什么</a>
+              </nav>
+            </div>
+            <div class="aside-card">
+              <p class="aside-title">Share</p>
+              <button class="share-btn" type="button" data-copy-link aria-label="复制本文链接">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2A5 5 0 0 0 12 20.1l1.1-1.1"/></svg>
+                <span data-copy-label>复制文章链接</span>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer container">
+    <a class="footer-brand" href="../index.html">余白 <span>© <span data-current-year>2027</span> 予安</span></a>
+    <p class="footer-note">用 HTML、CSS 和一点耐心手写而成。</p>
+    <div class="footer-links">
+      <a href="../feed.xml">RSS</a>
+      <a href="../index.html#archive">全部文章</a>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

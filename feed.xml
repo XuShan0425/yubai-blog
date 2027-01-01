@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>余白 · 予安的个人博客</title>
+    <link>https://xushan0425.github.io/yubai-blog/</link>
+    <atom:link href="https://xushan0425.github.io/yubai-blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>在喧闹的世界里，留一点余白。这里记录关于思考、技术、生活与阅读的诚实片段。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0800</lastBuildDate>
+    <generator>手写的静态 HTML</generator>
+    <image>
+      <url>https://xushan0425.github.io/yubai-blog/assets/images/og-cover.png</url>
+      <title>余白 · 予安的个人博客</title>
+      <link>https://xushan0425.github.io/yubai-blog/</link>
+    </image>
+    <item>
+      <title>我为什么开始写博客：在算法时代，保留一块自己的地</title>
+      <link>https://xushan0425.github.io/yubai-blog/posts/why-i-blog.html</link>
+      <guid isPermaLink="true">https://xushan0425.github.io/yubai-blog/posts/why-i-blog.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+      <category>思考</category>
+      <description>当表达越来越像一场表演，写作还能不能只是一件诚实的事？这是我重新打开空白文档的第一个理由，也是我想守住的一小块地方。</description>
+    </item>
+    <item>
+      <title>慢一点的早晨，更接近生活本来的样子</title>
+      <link>https://xushan0425.github.io/yubai-blog/posts/slow-morning.html</link>
+      <guid isPermaLink="true">https://xushan0425.github.io/yubai-blog/posts/slow-morning.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+      <category>生活</category>
+      <description>关掉闹钟，认真冲一杯咖啡。那些看起来“没有产出”的时刻，往往在悄悄把我们还给自己。</description>
+    </item>
+    <item>
+      <title>给个人网站做减法：没有框架，也能好好写博客</title>
+      <link>https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html</link>
+      <guid isPermaLink="true">https://xushan0425.github.io/yubai-blog/posts/web-simplicity.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
+      <category>技术</category>
+      <description>一次关于个人主页的断舍离：不用框架、不做瀑布流、不追新技术，只留下文字、留白和一点点手写的温度。</description>
+    </item>
+    <item>
+      <title>把一本书读薄，再把日子读厚</title>
+      <link>https://xushan0425.github.io/yubai-blog/posts/reading-slowly.html</link>
+      <guid isPermaLink="true">https://xushan0425.github.io/yubai-blog/posts/reading-slowly.html</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <category>阅读</category>
+      <description>阅读不是为了收集观点，而是为了在下一次面对生活时，多一双安静的眼睛。</description>
+    </item>
+  </channel>
+</rss>

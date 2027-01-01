@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="avTitle avDesc">
+  <title id="avTitle">予安的插画头像</title>
+  <desc id="avDesc">一位戴圆框眼镜、穿橘色毛衣的年轻写作者，背景是鼠尾草绿与一轮暖色太阳。</desc>
+  <defs>
+    <filter id="avGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="#7d9078"/>
+  <circle cx="412" cy="388" r="286" fill="#efdfc9"/>
+  <circle cx="704" cy="162" r="126" fill="#dc5a36"/>
+  <path d="M34 70h146M34 92h98" stroke="#1f2d2c" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+
+  <!-- background leaves -->
+  <g>
+    <path d="M-20 742c102-20 182-78 240-166M-24 594c92-8 164-52 216-124M-8 428c74 4 134-26 180-84" fill="none" stroke="#233a36" stroke-width="8" stroke-linecap="round"/>
+    <path d="M24 656c94-6 170-42 226-108-96-6-176 32-226 108ZM0 500c82 2 152-26 204-82-84-8-158 24-204 82ZM96 748c58-42 94-96 102-160-66 34-104 86-102 160Z" fill="#58735f"/>
+  </g>
+
+  <!-- shoulders + shirt -->
+  <path d="M52 1000c10-178 124-292 274-326l80 74 80-74c150 34 260 148 268 326Z" fill="#d75c3b"/>
+  <path d="M78 1000c14-126 68-224 164-282-56 88-82 178-86 282ZM722 1000c-12-122-62-214-158-270 56 86 84 174 90 270Z" fill="#b64528" opacity=".5"/>
+  <path d="M330 680l82 94 84-94 50 28-134 152-142-152Z" fill="#f7ecda"/>
+  <path d="M376 722l38 46 38-46-38 98Z" fill="#e3d2ba"/>
+
+  <!-- neck -->
+  <path d="M354 544h112v140c-24 34-82 34-112 0Z" fill="#dba27d"/>
+  <path d="M354 612c30 24 76 24 112 0v44c-24 30-82 30-112 0Z" fill="#c98d6c" opacity=".55"/>
+
+  <!-- ears -->
+  <ellipse cx="286" cy="412" rx="25" ry="42" fill="#e3ad86"/>
+  <ellipse cx="536" cy="412" rx="25" ry="42" fill="#e3ad86"/>
+  <circle cx="286" cy="458" r="12" fill="#efc16f"/>
+  <circle cx="536" cy="458" r="12" fill="#efc16f"/>
+
+  <!-- hair bun -->
+  <circle cx="520" cy="198" r="58" fill="#1e2b2c"/>
+
+  <!-- face -->
+  <path d="M292 354c0-90 52-140 120-140 76 0 122 54 122 142 0 92-36 176-122 200-84-18-120-108-120-202Z" fill="#e8b58e"/>
+  <ellipse cx="342" cy="452" rx="24" ry="16" fill="#d86e5e" opacity=".32"/>
+  <ellipse cx="486" cy="452" rx="24" ry="16" fill="#d86e5e" opacity=".32"/>
+
+  <!-- hair -->
+  <path d="M278 402c-24-108 14-206 110-226 88-18 158 40 160 148 0 32-8 62-24 84-2-54-20-94-52-116-54 26-110 8-144-22-22 34-34 76-36 132Z" fill="#1e2b2c"/>
+  <path d="M292 360c-2 38 4 76 18 104 4-28 2-58 2-88ZM530 352c2 42-4 82-20 112-2-30 0-62 0-94Z" fill="#1e2b2c"/>
+  <path d="M348 268c42 32 98 44 150 22-20-24-54-40-92-42-22-2-42 6-58 20Z" fill="#2d3d3d" opacity=".65"/>
+
+  <!-- glasses -->
+  <g fill="#fff9ef" fill-opacity=".13" stroke="#1e2b2c" stroke-width="7">
+    <circle cx="356" cy="388" r="49"/>
+    <circle cx="466" cy="388" r="49"/>
+  </g>
+  <path d="M405 386c4-7 9-7 13 0M307 380l-20-6M515 380l20-6" fill="none" stroke="#1e2b2c" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <path d="M340 390c8-7 20-7 28 0M458 390c8-7 20-7 28 0" fill="none" stroke="#1e2b2c" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="354" cy="398" r="4" fill="#1e2b2c"/>
+  <circle cx="470" cy="398" r="4" fill="#1e2b2c"/>
+
+  <!-- nose + smile -->
+  <path d="M412 398c-7 24-11 38 3 44 7 3 14 1 20-4" fill="none" stroke="#b06e55" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 480c20 18 48 18 66 0" fill="none" stroke="#8c3b30" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- foreground leaves -->
+  <g>
+    <path d="M820 1000c-22-128-74-224-156-292M810 850c-50-18-84-52-102-100 52 4 90 38 102 100ZM760 754c22-48 58-76 112-86-18 48-54 78-112 86Z" fill="#21403a"/>
+    <path d="M822 1000c-16-90-52-162-112-214" fill="none" stroke="#1e3532" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <path d="M22 22h756v956H22Z" fill="none" stroke="#1f2d2c" stroke-opacity=".22"/>
+  <rect width="800" height="1000" filter="url(#avGrain)" opacity=".5" style="mix-blend-mode:multiply"/>
+</svg>

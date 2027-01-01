@@ -1,0 +1,14 @@
+# Local build cache and working screenshots — not part of the site
+tools/.cache/
+tools/font-build.log
+preview/
+__pycache__/
+*.pyc
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
