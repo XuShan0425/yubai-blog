@@ -13,9 +13,9 @@
 - [x] Tong 第一轮记者式采访提纲完成（`interview-round1.md`）
 - [x] Tong 提供的署名、头像原图与圆形裁切预览已归档（工作区，不进公开 PR）
 - [x] 策划与采访文档落入新工作文件夹并完成本文件
-- [ ] 提交并推送 feature 分支
-- [ ] 创建 GitHub PR，记录 PR 编号与 URL
-- [ ] 检查 PR 文件列表只包含文档，确认 `main` 与线上站点未被本任务修改
+- [x] 提交并推送 feature 分支：首个文档提交 `bd0533f`（`docs: add audience editions plan and interview guide`）已推送到 `origin/feat/audience-editions`
+- [x] 创建 GitHub PR：`#1`，https://github.com/XuShan0425/yubai-blog/pull/1（OPEN，非 Draft）
+- [x] 检查 PR 文件列表只包含 `docs/audience-editions/` 下 5 个文档（+380 行、0 删除）；`origin/main` 仍为 `4c46267`，线上站点未被本任务修改
 
 ## 阶段 1｜真实素材回收与文案（进行中）
 
@@ -40,12 +40,12 @@
 
 - [x] 独立文件夹与 feature 分支存在，且未改动线上 `main`
 - [x] 产品一页纸、路线图与指标、首轮采访提纲、README 与本进度文件齐全
-- [ ] 提交、推送并创建 GitHub PR，PR URL 记录在下方
-- [ ] 进度文件逐项打勾，PR 检查通过后收口任务块
+- [x] 提交、推送并创建 GitHub PR，PR URL 记录在下方
+- [x] 进度文件逐项打勾，PR 检查通过后收口任务块
 
 ## 交付记录
 
 - 工作文件夹：`H:\ARCHIVE\yubai-blog-v2`
 - 分支：`feat/audience-editions`
-- PR：待创建后更新
-
+- PR：`#1`，https://github.com/XuShan0425/yubai-blog/pull/1（OPEN，基线 `main@4c46267`，PR 头提交 `bd0533f`）
+- PR 文件：5 个，全部位于 `docs/audience-editions/`
